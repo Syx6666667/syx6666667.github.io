@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="320" viewBox="0 0 160 160" aria-label="YS" role="img">
+      <circle cx="80" cy="80" r="80" fill="#144e60"/>
+      <g fill="none" stroke="#90c7cc" stroke-width=".85" opacity=".75"><path d="M-10 89 Q50 120 99 100 T178 80"/><path d="M-10 94 Q50 127 99 104 T178 85"/><path d="M-10 99 Q50 134 99 108 T178 90"/><path d="M-10 104 Q50 141 99 112 T178 95"/><path d="M-10 109 Q50 148 99 116 T178 100"/><path d="M-10 114 Q50 155 99 120 T178 105"/><path d="M-10 119 Q50 162 99 124 T178 110"/><path d="M-10 124 Q50 169 99 128 T178 115"/><path d="M-10 129 Q50 176 99 132 T178 120"/><path d="M-10 134 Q50 183 99 136 T178 125"/><path d="M-10 139 Q50 190 99 140 T178 130"/><path d="M-10 144 Q50 197 99 144 T178 135"/><path d="M-10 149 Q50 204 99 148 T178 140"/></g>
+      <text x="79" y="87" text-anchor="middle" font-size="60" font-family="Georgia,serif" fill="#fff" letter-spacing="-3">YS</text>
+    </svg>
